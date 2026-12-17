@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filia Alexandra Peilouw — Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body class="dark-mode">
+  <header class="floating-nav-wrap">
+    <nav class="pill-navbar" aria-label="Main Menu">
+      <button type="button" class="nav-pill active" data-target="home" data-theme="dark">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </button>
+      <button type="button" class="nav-pill" data-target="about" data-theme="dark">
+        <i class="fa-solid fa-user"></i>
+        <span>About</span>
+      </button>
+      <button type="button" class="nav-pill" data-target="portfolio" data-theme="light">
+        <i class="fa-solid fa-briefcase"></i>
+        <span>Portfolio</span>
+      </button>
+      <button type="button" class="nav-pill" data-target="contact" data-theme="light">
+        <i class="fa-solid fa-envelope"></i>
+        <span>Contact</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- ==================== 1. HOME ==================== -->
+    <section id="home" class="page-panel active">
+      <div class="hero-fullscreen">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">WELCOME TO MY<br>PORTFOLIO</h1>
+          <p class="hero-subtitle">Holla, I'm Filia! Welcome to my little corner on the internet</p>
+          <button type="button" id="btn-explore-more" class="primary-blue-btn">
+            <i class="fa-solid fa-compass"></i>
+            <span>Explore More</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ==================== -->
+    <section id="about" class="page-panel">
+      <div class="section-container">
+        <h2 class="big-section-heading">About Me</h2>
+
+        <div class="about-two-col">
+          <div class="about-left-photo">
+            <div class="profile-frame img-hover-zoom" data-src="Assets/fotoprofile.jpg" data-caption="Profile — fotoprofile.jpg">
+              <img src="Assets/fotoprofile.jpg" alt="Foto Profil Filia Alexandra Peilouw">
+            </div>
+          </div>
+
+          <div class="about-right-bio">
+            <p>
+              Hi, my name is Filia Alexandra Peilouw, though people usually call me Fili. I'm originally from Nusalaut, specifically from Abubu, and I'll be turning 20 this coming December.
+            </p>
+            <p>
+              Right now, I'm an active undergraduate student majoring in Mathematics. While numbers and formulas might make some people dizzy, I have a special interest in applied math, I really love seeing how math can be used to solve real-world problems.
+            </p>
+            <p>
+              Outside of classes, listening to music and watching movies (especially action movies), which are my absolute favorite—are some of the things that keep my days lively. Beyond just enjoying music and films, I also enjoy expressing my creative side through drawing and playing guitar, and I even wrote a song once. For me, mixing the logical side of math with the artistic side of music and drawing is such a fun balance to have.
+            </p>
+
+            <div class="about-action-row">
+              <button type="button" id="btn-view-projects" class="primary-blue-btn">
+                <i class="fa-solid fa-folder-open"></i>
+                <span>View Projects</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS (Art & Music) ==================== -->
+    <section id="projects" class="page-panel">
+      <div class="section-container">
+        <div class="panel-top-bar">
+          <h2 class="big-section-heading no-margin">Projects</h2>
+          <button type="button" id="btn-back-about" class="ghost-back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Back to About</span>
+          </button>
+        </div>
+
+        <h3 class="category-heading"><i class="fa-solid fa-palette"></i> Art</h3>
+        <div class="gallery-grid-4">
+          <div class="gallery-card img-hover-zoom" data-src="Assets/gambar1.png" data-caption="Art — gambar1.png">
+            <img src="Assets/gambar1.png" alt="gambar1.png">
+            <span class="photo-label">gambar1.png</span>
+          </div>
+          <div class="gallery-card img-hover-zoom" data-src="Assets/gambar2.jpg" data-caption="Art — gambar2.jpg">
+            <img src="Assets/gambar2.jpg" alt="gambar2.jpg">
+            <span class="photo-label">gambar2.jpg</span>
+          </div>
+          <div class="gallery-card img-hover-zoom" data-src="Assets/gambar3.jpg" data-caption="Art — gambar3.jpg">
+            <img src="Assets/gambar3.jpg" alt="gambar3.jpg">
+            <span class="photo-label">gambar3.jpg</span>
+          </div>
+          <div class="gallery-card img-hover-zoom" data-src="Assets/gambar4.png" data-caption="Art — gambar4.png">
+            <img src="Assets/gambar4.png" alt="gambar4.png">
+            <span class="photo-label">gambar4.png</span>
+          </div>
+        </div>
+
+        <h3 class="category-heading"><i class="fa-solid fa-music"></i> Music</h3>
+        <div class="gallery-grid-music">
+          <div class="gallery-card img-hover-zoom" data-src="Assets/musik1.jpeg" data-caption="Music — musik1.jpeg">
+            <img src="Assets/musik1.jpeg" alt="musik1.jpeg">
+            <span class="photo-label">musik1.jpeg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PORTFOLIO (Background jurusan.jpeg) ==================== -->
+    <section id="portfolio" class="page-panel">
+      <div class="section-container">
+        <h2 class="big-section-heading light-title">PORTFOLIO</h2>
+
+        <div class="timeline-two-col">
+          <div class="timeline-column">
+            <h3 class="col-heading light-col-heading">Education</h3>
+            <div class="timeline-card light-timeline-card">
+              <div class="timeline-top">
+                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                  <h4>Bachelor's Degree in Mathematics</h4>
+                  <span class="timeline-sub">Pattimura University (2024-Present)</span>
+                </div>
+              </div>
+              <p class="timeline-detail"><strong>Current GPA:</strong> 3.48/4.00</p>
+              <p class="timeline-detail"><strong>Academic interest:</strong> Applied Mathematics</p>
+              <p class="timeline-detail"><strong>Academic focus:</strong> Applied mathematics, mathematical modeling, operations research, optimization, and analytical problem-solving.</p>
+            </div>
+          </div>
+
+          <div class="timeline-column">
+            <h3 class="col-heading light-col-heading">Experience</h3>
+            <div class="timeline-card light-timeline-card">
+              <div class="timeline-top">
+                <div class="timeline-icon"><i class="fa-solid fa-users"></i></div>
+                <div>
+                  <h4>Media and Information Division HIMATIKA</h4>
+                  <span class="timeline-sub">Organizational Experience</span>
+                </div>
+              </div>
+              <ul class="exp-list">
+                <li>Coordinated division meetings and aligned internal workflows across media and information initiatives.</li>
+                <li>Planned and established the division's publication schedule for the organizational term.</li>
+                <li>Monitored, supervised, and held full responsibility for media outputs and documentation supporting association events.</li>
+              </ul>
+
+              <div class="doc-btn-wrap">
+                <button type="button" id="btn-open-docs" class="primary-blue-btn">
+                  <i class="fa-solid fa-images"></i>
+                  <span>Open Documentation</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="documentation-box" class="documentation-box">
+          <div class="doc-box-header">
+            <h3><i class="fa-solid fa-images"></i> Documentation (dokumentasi1.jpg & dokumentasi2.jpg)</h3>
+            <button type="button" id="btn-close-docs" class="close-doc-btn">
+              <i class="fa-solid fa-xmark"></i>
+              <span>Tutup</span>
+            </button>
+          </div>
+          <div class="doc-two-grid">
+            <div class="doc-card img-hover-zoom" data-src="Assets/dokumentasi1.jpg" data-caption="Documentation — dokumentasi1.jpg">
+              <img src="Assets/dokumentasi1.jpg" alt="dokumentasi1.jpg">
+              <span class="photo-label">dokumentasi1.jpg</span>
+            </div>
+            <div class="doc-card img-hover-zoom" data-src="Assets/dokumentasi2.jpg" data-caption="Documentation — dokumentasi2.jpg">
+              <img src="Assets/dokumentasi2.jpg" alt="dokumentasi2.jpg">
+              <span class="photo-label">dokumentasi2.jpg</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. CONTACT ==================== -->
+    <section id="contact" class="page-panel">
+      <div class="section-container">
+        <h2 class="big-section-heading light-title">CONTACT</h2>
+
+        <div class="contact-two-col">
+          <div class="white-card">
+            <h3>Get in Touch</h3>
+            <p class="muted-text">Let's connect! You can find me or drop a message through any of the channels below:</p>
+
+            <div class="social-links-grid">
+              <a href="mailto:filialxndra@gmail.com" class="social-box">
+                <span class="social-icon email-bg"><i class="fa-solid fa-envelope"></i></span>
+                <div>
+                  <strong>Email</strong>
+                  <small>filialxndra@gmail.com</small>
+                </div>
+              </a>
+              <a href="tel:+6282199161908" class="social-box">
+                <span class="social-icon phone-bg"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <strong>Phone</strong>
+                  <small>+62 821-9916-1908</small>
+                </div>
+              </a>
+              <a href="https://instagram.com/filialxndr_" target="_blank" rel="noopener noreferrer" class="social-box">
+                <span class="social-icon ig-bg"><i class="fa-brands fa-instagram"></i></span>
+                <div>
+                  <strong>Instagram</strong>
+                  <small>@filialxndr_</small>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="white-card">
+            <h3>Send a Message</h3>
+            <form id="contact-form" class="clean-form">
+              <div class="input-group">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="sender-name" placeholder="Your Name" required>
+              </div>
+              <div class="input-group">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="sender-email" placeholder="Your Email" required>
+              </div>
+              <div class="input-group textarea-group">
+                <i class="fa-regular fa-comment"></i>
+                <textarea id="sender-msg" rows="4" placeholder="Your Message" required></textarea>
+              </div>
+              <button type="submit" class="primary-blue-btn full-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal / Lightbox untuk membuka foto ukuran penuh saat diklik -->
+  <div id="photo-modal" class="photo-modal" aria-hidden="true">
+    <button type="button" id="close-modal" class="close-modal" aria-label="Close photo">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <img id="modal-img" src="" alt="Preview Foto">
+    <p id="modal-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
